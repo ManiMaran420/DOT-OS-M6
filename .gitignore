@@ -1,0 +1,16 @@
+.sources/
+build/
+out/
+.gradle/
+*.apk
+*.img
+*.bin
+*.zip
+*.tar.gz
+*.key
+*.pem
+*.jks
+*.keystore
+*-diagnostics.txt
+*-private-diagnostics.txt
+.env

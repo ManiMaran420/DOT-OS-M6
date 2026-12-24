@@ -1,0 +1,27 @@
+name: TEST - DOT OS M6 source documentation
+on:
+  push:
+    branches: [test]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Validate required docs and branding
+        run: |
+          set -euo pipefail
+          for file in README.md INSTALL.md ARCHITECTURE.md ROADMAP.md CONTRIBUTING.md NOTICE.md RELEASE-POLICY.md assets/banner.svg; do
+            test -s "$file"
+          done
+          python3 -c 'import pathlib, xml.etree.ElementTree as ET; [ET.parse(p) for p in pathlib.Path("assets").glob("*.svg")]'
+          if git ls-files | grep -Ei '\.(img|bin|zip|apk|ota)$'; then
+            echo '::error::Binary payload is not allowed in this documentation-only repository'
+            exit 1
+          fi
+          echo 'Documentation and SVG checks passed; no firmware built or approved.'

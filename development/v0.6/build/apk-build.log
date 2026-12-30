@@ -1,0 +1,22 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+3 warnings
+ 'classes.dex'...
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=DOT M6 Development
+Signer #1 certificate SHA-256 digest: bb6c17b9072440fb021340509c4e42fd736de170adcd115d81cb441539aa5349
+Signer #1 certificate SHA-1 digest: afb82031386d5dd83c7e41bc6b72af59c7b69a01
+Signer #1 certificate MD5 digest: 61c22f7e8abeea575b700c703881c7a7
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: cae49c9caaf9ee398ec512631e1e58723bf1d5b74714c3d226f9328e04c5aef4
+Signer #1 public key SHA-1 digest: 30607a77d2fa8ced83a43b13bdf902cfdf2a6af0
+Signer #1 public key MD5 digest: 10826e69d812e218133b63d198947b4e

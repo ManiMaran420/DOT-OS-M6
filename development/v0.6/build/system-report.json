@@ -1,0 +1,15 @@
+{
+  "base": "a5c366c62009ed9430c782cd14d12faca57cda9ee0e0eb59a91432a9455b1f80",
+  "image_sha256": "54d676b97f78ec9355b5d5005ad3a2e52333e8557929bd128e3feae82b47b11b",
+  "apk_sha256": "290cda0b0618c345180086ae9258e6a6d7a306867d5db4ac5baa77ffb9462555",
+  "removed": [
+    "PrintRecommendationService",
+    "GoogleJapanese",
+    "KoreanInputmethod",
+    "PinyinIME"
+  ],
+  "zero_free_blocks": true,
+  "before": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nsystem: 1808/63104 files (0.1% non-contiguous), 237633/251997 blocks\ne2fsck 1.47.2 (1-Jan-2025)\n",
+  "after": "Pass 1: Checking inodes, blocks, and sizes\nPass 2: Checking directory structure\nPass 3: Checking directory connectivity\nPass 4: Checking reference counts\nPass 5: Checking group summary information\nsystem: 1784/63104 files (0.1% non-contiguous), 217469/251997 blocks\ne2fsck 1.47.2 (1-Jan-2025)\n",
+  "device_test": "not run"
+}

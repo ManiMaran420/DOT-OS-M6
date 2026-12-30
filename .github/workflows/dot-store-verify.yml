@@ -1,0 +1,15 @@
+name: Verify DOT development catalog
+on:
+  push:
+    paths: ['appstore/**','development/v0.6/**']
+  pull_request:
+    paths: ['appstore/**','development/v0.6/**']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 development/v0.6/tests/verify-catalog.py
+      - run: cmp appstore/catalog.signed.json development/v0.6/store/catalog.signed.json && cmp appstore/apks/DOT-Home-v0.6.apk development/v0.6/build/DOT-Home-v0.6.apk

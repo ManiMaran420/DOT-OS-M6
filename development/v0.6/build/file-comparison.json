@@ -1,0 +1,24 @@
+{
+  "base_entries": 1461,
+  "candidate_entries": 1448,
+  "removed": [
+    "/app/GoogleJapanese/GoogleJapanese.apk",
+    "/app/GoogleJapanese/lib/arm/libmozc.so",
+    "/app/KoreanInputmethod/KoreanInputmethod.apk",
+    "/app/KoreanInputmethod/lib/arm/liben_data_bundle.so",
+    "/app/KoreanInputmethod/lib/arm/libhmm_gesture.so",
+    "/app/KoreanInputmethod/lib/arm/libkorean_data_bundle.so",
+    "/app/PinyinIME/PinyinIME.apk",
+    "/app/PinyinIME/lib/arm/liben_data_bundle.so",
+    "/app/PinyinIME/lib/arm/libgnustl_shared.so",
+    "/app/PinyinIME/lib/arm/libhmm_gesture_hwr_zh.so",
+    "/app/PinyinIME/lib/arm/libhwrword.so",
+    "/app/PinyinIME/lib/arm/libpinyin_data_bundle.so",
+    "/app/PrintRecommendationService/PrintRecommendationService.apk",
+    "/app/PrintRecommendationService/oat/arm/PrintRecommendationService.odex"
+  ],
+  "added": [
+    "/app/DOTHome/DOTHome.apk"
+  ],
+  "changed": []
+}

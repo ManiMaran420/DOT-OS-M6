@@ -14,3 +14,6 @@ out/
 *-diagnostics.txt
 *-private-diagnostics.txt
 .env
+
+__pycache__/
+*.pyc

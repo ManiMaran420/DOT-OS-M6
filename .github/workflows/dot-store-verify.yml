@@ -1,9 +1,8 @@
-name: Verify DOT development catalog
+name: DOT M6 offline regression
 on:
   push:
-    paths: ['appstore/**','development/v0.6/**']
   pull_request:
-    paths: ['appstore/**','development/v0.6/**']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -11,5 +10,25 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 development/v0.6/tests/verify-catalog.py
-      - run: cmp appstore/catalog.signed.json development/v0.6/store/catalog.signed.json && cmp appstore/apks/DOT-Home-v0.6.apk development/v0.6/build/DOT-Home-v0.6.apk
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-24' 'build-tools;34.0.0'
+      - name: Validate published signed APK and catalog
+        run: |
+          export BUILD_TOOLS="$ANDROID_HOME/build-tools/34.0.0"
+          python3 development/v0.7/tests/verify-catalog.py
+          python3 development/v0.7/tests/test_ota.py
+      - name: Compile source with a disposable CI key
+        run: |
+          export ANDROID_JAR="$ANDROID_HOME/platforms/android-24/android.jar"
+          export BUILD_TOOLS="$ANDROID_HOME/build-tools/34.0.0"
+          export DOT_KEYSTORE="$RUNNER_TEMP/ci.p12"
+          export DOT_KEY_PASS=ci-only-disposable
+          keytool -genkeypair -storetype PKCS12 -keystore "$DOT_KEYSTORE" -storepass:env DOT_KEY_PASS -alias dotdev -keyalg RSA -keysize 2048 -validity 2 -dname CN=CI
+          bash development/v0.7/tools/build-apk.sh
+          "$BUILD_TOOLS/apksigner" verify --min-sdk-version 24 development/v0.7/build/DOT-Home-v0.7.apk
+      - name: Check Python source
+        run: python3 -m compileall -q development/v0.7/tools development/v0.7/tests

@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "device": "fiio-m6",
-  "revision": 1,
+  "revision": 2,
   "channel": "development",
   "apps": [
     {
-      "title": "DOT Home v0.6 (TEST)",
+      "title": "DOT Home v0.7 (TEST)",
       "package": "org.dot.m6.home",
-      "versionCode": 6,
+      "versionCode": 7,
       "minSdk": 24,
-      "sizeBytes": 25046,
-      "sha256": "290cda0b0618c345180086ae9258e6a6d7a306867d5db4ac5baa77ffb9462555",
+      "sizeBytes": 29142,
+      "sha256": "c2a666dfe4308768b7e9004bf5e53077859488d9c2d40361f57d03906f564969",
       "signerSha256": "bb6c17b9072440fb021340509c4e42fd736de170adcd115d81cb441539aa5349",
-      "url": "https://raw.githubusercontent.com/ManiMaran420/DOT-OS-M6/main/appstore/apks/DOT-Home-v0.6.apk",
-      "testedOn": "Offline APK signature and compilation only; M6 device pending",
+      "url": "https://raw.githubusercontent.com/ManiMaran420/DOT-OS-M6/main/appstore/apks/DOT-Home-v0.7.apk",
+      "testedOn": "Compiled and offline verified; M6 hardware tests pending",
       "license": "DOT project source"
     }
   ]

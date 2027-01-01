@@ -11,4 +11,4 @@ Original source history, copyright notices and component licenses remain with th
 
 [Existing third-party obligations](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9/blob/master/THIRD_PARTY.md) and [pinned source manifest](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9/blob/master/sources.lock.json) govern reference-source tracking.
 
-This starter contains newly prepared documentation and artwork only. It does not redistribute kernel code, vendor firmware, proprietary libraries or executable binaries. A license for new standalone project work remains a maintainer decision; no blanket relicensing of upstream code is asserted.
+The repository contains DOT documentation, artwork, original launcher/store source and development APK binaries. It does not redistribute vendor firmware, proprietary libraries or kernel binaries. A license for new standalone project work remains a maintainer decision; no blanket relicensing of upstream code is asserted.

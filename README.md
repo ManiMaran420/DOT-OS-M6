@@ -27,9 +27,17 @@ These are goals, not verified firmware capabilities. No flashable firmware is in
 
 [Architecture](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-## Existing implementation
+## Development v0.7
+- [Installation and recovery guide](INSTALL.md)
+- [Complete system audit](docs/AUDIT.md)
+- [Physical test matrix](docs/HARDWARE-TEST.md)
+- [Interactive virtual M6](docs/index.html) — download and open locally in a browser. 
+- [v0.7 native source and build instructions](development/v0.7/README.md)
+- [DOT App Store](appstore/README.md)
 
-The existing experimental design, launcher prototype, source manifest and tools remain in the [M6 development fork](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9). The [original FiiO kernel](https://github.com/FiiOapp/FiiO_Kernel_Android_M6-M7-M9) and [additional FiiO reference](https://github.com/FiiOapp/FiiO_Kernel_OpenSource) remain separate.
+The native APK is compiled, development-signed and verified offline. A private stock-derived system-only OTA was also compiled and verified offline. No M6 has been physically tested with this build. No vendor firmware image is hosted here.
+
+Earlier experimental work and source manifest remain in the [M6 development fork](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9).
 
 ## Special thanks
 

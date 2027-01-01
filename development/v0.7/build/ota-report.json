@@ -1,0 +1,17 @@
+{
+  "sha256": "baf694361f2fd0747b3223cd2cd05bc1da7b1565cb97d87d341e57fdca4903ec",
+  "size": 502904854,
+  "members": [
+    "META-INF/com/android/metadata",
+    "META-INF/com/android/otacert",
+    "META-INF/com/google/android/update-binary",
+    "META-INF/com/google/android/updater-script",
+    "system.new.dat",
+    "system.patch.dat",
+    "system.transfer.list"
+  ],
+  "crc": "pass",
+  "signature": "pass against base embedded public test certificate",
+  "system_image": "cb9b77ee04794236580633b01d1cef34897d2a17ac69dfb4bcc901b43fec5f4c",
+  "hardware": "not tested"
+}

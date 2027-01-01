@@ -29,3 +29,7 @@ Preview values, charts, playback and actions are synthetic. Unsupported commands
 Open [interactive workbench](ui-workbench.html). Select any source ID from the tree. Use the original reference and retest notes, choose a decision, then type the new label, destination, behaviour and test expectation. Explore the independent virtual design using the device panel; choose Design studio to customize palette, dot size and home modules. Export the JSON and send it back; blank entries stay undecided. The preview does not install firmware or play audio. No destructive actions operate on the host.
 
 Previous tree exports with schema `m6-fw104-map-1` may be imported. Feedback is local to the browser until explicitly exported. Do not include passwords or private firmware keys.
+
+### Visual asset review gate
+
+Before porting to native Android, use Design/select mode in the workbench to tap any rendered control or surface, open its linked Design brief, and attach your own raster icon, image/GIF or style reference. The original 266 entries remain intact; 42 separate proposed DOT entries describe new visual modules, dock, studio and monitor. Browse by readable category, name, index or current screen. Test mode retains simulated behavior. Export the JSON including the local attachments and send it back; no assets are published automatically. Confirm each imported asset's permissions and native memory/animation budget before including it in firmware.

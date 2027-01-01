@@ -1672,5 +1672,259 @@
       "activity_count": 0,
       "layout_count": 1
     }
+  ],
+  "proposal_nodes": [
+    [
+      "U1",
+      "Precision Void UI — new design",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01",
+      "Home dashboard",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.01",
+      "Dot clock",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.02",
+      "Now playing card",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.03",
+      "EQ pulse card",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.04",
+      "Storage card",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.05",
+      "Listening history card",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.01.06",
+      "System status card",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02",
+      "Bottom navigation",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02.01",
+      "Home tab",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02.02",
+      "Music tab",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02.03",
+      "Equalizer tab",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02.04",
+      "Files tab",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.02.05",
+      "Apps tab",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03",
+      "Design studio",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.01",
+      "Accent colours",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.02",
+      "Custom colour picker",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.03",
+      "Dot size",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.04",
+      "Widget visibility",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.05",
+      "Widget ordering",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.03.06",
+      "Restore design defaults",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.04",
+      "Player visuals",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.04.01",
+      "Circular dot artwork",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.04.02",
+      "Waveform style",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.04.03",
+      "Track metadata",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.05",
+      "System monitor",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.05.01",
+      "Battery status",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.05.02",
+      "Temperature",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.05.03",
+      "Storage status",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.05.04",
+      "Motion status",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06",
+      "App grid",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.01",
+      "Design studio shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.02",
+      "Monitor shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.03",
+      "Queue shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.04",
+      "Store shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.05",
+      "Device shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.06.06",
+      "Updater shortcut",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.07",
+      "Screen surface / visual style",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.07.01",
+      "Page header / title",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.07.02",
+      "Back button",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.07.03",
+      "Screen background",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ],
+    [
+      "U1.07.04",
+      "Status strip",
+      "DOT v0.8 proposed interface · not stock firmware",
+      "Review visual placement, accessibility and native feasibility; test actual M6 only after integration."
+    ]
   ]
 }

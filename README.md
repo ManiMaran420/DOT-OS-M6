@@ -42,7 +42,7 @@ Earlier experimental work and source manifest remain in the [M6 development fork
 ## v0.8 UI design review (no firmware change)
 
 - [UI roadmap](docs/ui/UI-ROADMAP.md) · [Precision Void design specification](docs/ui/UI-DESIGN.md)
-- [Interactive UI workbench](https://manimaran420.github.io/DOT-OS-M6/ui/ui-workbench.html) — 266 stock-derived and historical DOT entries, editable design decisions, user-selectable colours, custom home modules and an independent 480×800 Precision Void-inspired simulator. Export decisions and design preferences before closing.
+- [Interactive UI workbench](https://manimaran420.github.io/DOT-OS-M6/ui/ui-workbench.html) — 266 stock-derived and historical DOT entries plus 42 new visual design entries, contextual tap-to-edit design briefs, local image/GIF/icon/style-reference attachments, user-selectable colours, custom home modules and an independent 480×800 Precision Void-inspired simulator. Export decisions, visual attachments and design preferences before closing.
 
 ## Special thanks
 

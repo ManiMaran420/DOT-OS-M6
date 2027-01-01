@@ -1,0 +1,1676 @@
+{
+  "schema": "m6-ui-workbench-1",
+  "stock_sha256": "18aade002af1f2822c27fa3d55a76b980e628a864aceb0ada4c52b8977fece9c",
+  "nodes": [
+    [
+      "01",
+      "Home",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01",
+      "Grid",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01.01",
+      "Two columns",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01.02",
+      "Background",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01.03",
+      "Icon style",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01.04",
+      "App labels",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.01.05",
+      "Scroll order",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02",
+      "Shortcuts",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02.01",
+      "FiiO Music",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02.02",
+      "File Management",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02.03",
+      "Gallery",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02.04",
+      "Technical Support",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.02.05",
+      "Settings",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.03",
+      "Streaming shortcuts",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.03.01",
+      "KKBOX",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.03.02",
+      "TIDAL",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.03.03",
+      "NetEase Music",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "01.03.04",
+      "MOOV",
+      "Launcher3 · p5",
+      "Launch each icon, return home and check scrolling after reboot."
+    ],
+    [
+      "02",
+      "System bars and shade",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01",
+      "Status bar",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.01",
+      "Volume icon",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.02",
+      "Volume level",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.03",
+      "Bluetooth state",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.04",
+      "Codec",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.05",
+      "Clock",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.06",
+      "PO / LO connection",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.07",
+      "microSD",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.08",
+      "Wi-Fi",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.01.09",
+      "Battery percentage",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02",
+      "Pull down",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.01",
+      "Compact strip",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.02",
+      "Notifications",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.03",
+      "Empty state",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.04",
+      "Expand and collapse",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.05",
+      "Date and time",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.06",
+      "Settings shortcut",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.02.07",
+      "Brightness slider",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03",
+      "Quick controls",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.01",
+      "Wi-Fi",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.02",
+      "Bluetooth",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.03",
+      "PO / LO",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.04",
+      "Storage",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.05",
+      "Filter settings",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "02.03.06",
+      "AirPlay",
+      "SystemUI · pp5,21",
+      "Open and close the shade during playback. Compare every indicator with its actual state."
+    ],
+    [
+      "03",
+      "Music home",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.01",
+      "Startup",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.01.01",
+      "First-run guide",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.01.02",
+      "Home shortcut",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.01.03",
+      "Settings shortcut",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02",
+      "Mini player",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02.01",
+      "Artwork",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02.02",
+      "Track title",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02.03",
+      "Artist",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02.04",
+      "Play control",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.02.05",
+      "Open player",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03",
+      "Library",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.01",
+      "All songs",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.02",
+      "Artists",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.03",
+      "Albums",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.04",
+      "My lists",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.05",
+      "Genre",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.03.06",
+      "Folders",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.04",
+      "History",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.04.01",
+      "Recently played",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.04.02",
+      "Most played",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "03.04.03",
+      "Recently added",
+      "FiiOMusic · activity_listmain · pp22–24",
+      "Check first launch, empty library, populated library and return from player."
+    ],
+    [
+      "04",
+      "Music lists and search",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.01",
+      "Sort",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.01.01",
+      "Date added",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.01.02",
+      "First letter",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.01.03",
+      "File name",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.01.04",
+      "Alphabet jump",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02",
+      "Track actions",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.01",
+      "Swipe left",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.02",
+      "Select multiple",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.03",
+      "Play selection",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.04",
+      "Favourite selection",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.05",
+      "Add to playlist",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.06",
+      "Delete selection",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.02.07",
+      "Exit selection",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.03",
+      "Search",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.03.01",
+      "Title",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.03.02",
+      "Album",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.03.03",
+      "Artist",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "04.03.04",
+      "Recent searches",
+      "FiiOMusic · pp24–26",
+      "Test long names, accents, empty search and bulk actions on disposable tracks."
+    ],
+    [
+      "05",
+      "Now playing",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.01",
+      "Header",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.01.01",
+      "Back",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.01.02",
+      "Search",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.01.03",
+      "EQ",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.01.04",
+      "More actions",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.02",
+      "Artwork tap",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.02.01",
+      "Cover",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.02.02",
+      "Lyrics",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.02.03",
+      "ID3 details",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.03",
+      "Queue",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.03.01",
+      "Swipe from left",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.03.02",
+      "Jump to song",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04",
+      "Transport",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04.01",
+      "Previous",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04.02",
+      "Play / pause",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04.03",
+      "Next",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04.04",
+      "Seek bar",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.04.05",
+      "Volume overlay",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.05",
+      "Play mode",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.05.01",
+      "Play once",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.05.02",
+      "Repeat track",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.05.03",
+      "Shuffle",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.05.04",
+      "Repeat all",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.06",
+      "Song actions",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.06.01",
+      "Add to playlist",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.06.02",
+      "Favourite",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.06.03",
+      "Track information",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "05.06.04",
+      "Delete track",
+      "FiiOMusic · pp25–27",
+      "Test paused and active states, gestures, queue transitions and lock / wake."
+    ],
+    [
+      "06",
+      "Equalizer",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.01",
+      "Controls",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.01.01",
+      "Enable EQ",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.01.02",
+      "Preset drawer",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.01.03",
+      "Custom preset",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.01.04",
+      "Reset",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02",
+      "Ten bands",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.01",
+      "Band 1",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.02",
+      "Band 2",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.03",
+      "Band 3",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.04",
+      "Band 4",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.05",
+      "Band 5",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.06",
+      "Band 6",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.07",
+      "Band 7",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.08",
+      "Band 8",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.09",
+      "Band 9",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "06.02.10",
+      "Band 10",
+      "FiiOMusic · p28",
+      "Use low output volume. Check bypass, presets, band changes and reset."
+    ],
+    [
+      "07",
+      "Settings",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.01",
+      "Wi-Fi",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.01.01",
+      "Enable",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.01.02",
+      "Network list",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.01.03",
+      "Connect",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.02",
+      "Bluetooth",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.02.01",
+      "Enable",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.02.02",
+      "Pair device",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.02.03",
+      "Disconnect",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.02.04",
+      "Receiver mode",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.03",
+      "Key lock · screen off",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.03.01",
+      "Play / pause",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.03.02",
+      "Volume up",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.03.03",
+      "Volume down",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04",
+      "General",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.01",
+      "About device",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.02",
+      "Power-off timers",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.03",
+      "Apps",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.04",
+      "Brightness",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.05",
+      "Wallpaper",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.06",
+      "Screen timeout",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.07",
+      "Date and time",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.08",
+      "Language and input",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.04.09",
+      "Screen lock",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.05",
+      "About device",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.05.01",
+      "Device name",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.05.02",
+      "Build number",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.06",
+      "Power-off timers",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.06.01",
+      "Sleep timer",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.06.02",
+      "Idle shutdown",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.07",
+      "Reset",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "07.07.01",
+      "Factory data reset",
+      "Settings · pp6–19",
+      "Check back navigation, persistence and reconnect after sleep. Cancel reset before confirmation."
+    ],
+    [
+      "08",
+      "Settings / Audio",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.01",
+      "Output",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.01.01",
+      "Headphones (PO)",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.01.02",
+      "Line out (LO)",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.02",
+      "Digital filter",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.02.01",
+      "Fast roll-off",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.02.02",
+      "Slow roll-off",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.02.03",
+      "Minimum phase",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.03",
+      "Wireless playback",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.03.01",
+      "Codec preference",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.04",
+      "Balance",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.04.01",
+      "Left",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.04.02",
+      "Centre",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.04.03",
+      "Right",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.05",
+      "Accessories",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.05.01",
+      "In-line remote",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.05.02",
+      "USB DAC",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "08.05.03",
+      "AirPlay guide",
+      "Settings · audio_settings · pp9–13",
+      "Check each route separately. Disconnect headphones before changing line output. Verify safe volume on return."
+    ],
+    [
+      "09",
+      "File Management",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.01",
+      "Navigation",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.01.01",
+      "Home",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.01.02",
+      "Search",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.01.03",
+      "Storage list",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.01.04",
+      "Folder browser",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.02",
+      "Categories",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.02.01",
+      "Music",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.02.02",
+      "Pictures",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.02.03",
+      "Documents",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.03",
+      "Viewer",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "09.03.01",
+      "Image preview",
+      "FiiOFileManager · activity_main_new · APK only",
+      "Test both storage locations, empty folders, long paths and card removal while idle."
+    ],
+    [
+      "10",
+      "Gallery",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "10.01",
+      "Screens",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "10.01.01",
+      "Main view",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "10.01.02",
+      "Choose image",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "10.01.03",
+      "Single image",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "10.01.04",
+      "Wallpaper crop",
+      "GalleryNew · manifest · APK only",
+      "Check empty gallery, image selection and back navigation."
+    ],
+    [
+      "11",
+      "Technical Support",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.01",
+      "Help",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.01.01",
+      "FAQ",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.01.02",
+      "Quick start guide",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.02",
+      "Firmware update",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.02.01",
+      "Online check",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.02.02",
+      "Local package picker",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "11.02.03",
+      "Update confirmation",
+      "AboutFiio + FiiOUpdate · pp19–21",
+      "Check online failure and local file selection. Cancel before installation or reboot."
+    ],
+    [
+      "12",
+      "Music settings and tools",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.01",
+      "Library scan",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.01.01",
+      "Scan settings",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.01.02",
+      "Select directory",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.01.03",
+      "Scan progress",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.01.04",
+      "File size filter",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.02",
+      "Appearance",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.02.01",
+      "Skin",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.02.02",
+      "Lock screen",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.02.03",
+      "Lyric settings",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03",
+      "Playback preferences",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03.01",
+      "Resume playback",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03.02",
+      "Default volume",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03.03",
+      "Maximum volume",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03.04",
+      "Track gain",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.03.05",
+      "Sleep timer",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.04",
+      "Connections",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.04.01",
+      "Wi-Fi transfer",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.04.02",
+      "DLNA",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.04.03",
+      "FiiO Link",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "12.04.04",
+      "USB audio",
+      "FiiOMusic · APK only",
+      "Confirm each entry exists on the player before redesign. Rescan a test library and compare counts."
+    ],
+    [
+      "13",
+      "Additional system screens",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.01",
+      "USB DAC",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.01.01",
+      "DAC screen",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.01.02",
+      "DAC settings",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.02",
+      "App installer",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.02.01",
+      "Install prompt",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.02.02",
+      "Permissions",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.02.03",
+      "Uninstall prompt",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03",
+      "Updater states",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03.01",
+      "Notification",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03.02",
+      "Download",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03.03",
+      "Updating",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03.04",
+      "Restart prompt",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "13.03.05",
+      "Delete package prompt",
+      "APK only · UsbAudioClass + PackageInstaller + FiiOUpdate",
+      "Check entry, cancellation and return paths without installing packages."
+    ],
+    [
+      "D1",
+      "DOT Home",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.01",
+      "Player",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.01.01",
+      "Open FiiO Music",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.01.02",
+      "Choose music application",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.01.03",
+      "Open audio file",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.01.04",
+      "Media volume",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.02",
+      "Apps",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.02.01",
+      "Installed applications",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.03",
+      "Store",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.03.01",
+      "Open store",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04",
+      "Device",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04.01",
+      "Wi-Fi",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04.02",
+      "Bluetooth",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04.03",
+      "Display and sleep",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04.04",
+      "Storage",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D1.04.05",
+      "Android settings",
+      "DOT v0.6 · HomeActivity.java",
+      "Verify player selection, unavailable handlers, app launching and hardware volume."
+    ],
+    [
+      "D2",
+      "DOT Store",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.01",
+      "Catalogue",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.01.01",
+      "Refresh GitHub",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.01.02",
+      "Import signed JSON",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.02",
+      "Package",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.02.01",
+      "Verify local APK",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.02.02",
+      "Download",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ],
+    [
+      "D2.02.03",
+      "Confirm installation",
+      "DOT v0.6 · StoreActivity.java",
+      "Check offline mode, bad signatures and cancellation before install."
+    ]
+  ],
+  "packages": [
+    {
+      "name": "Launcher3",
+      "package": "com.android.launcher3",
+      "activity_count": 6,
+      "layout_count": 59
+    },
+    {
+      "name": "SystemUI",
+      "package": "com.android.systemui",
+      "activity_count": 23,
+      "layout_count": 265
+    },
+    {
+      "name": "Settings",
+      "package": "com.android.settings",
+      "activity_count": 185,
+      "layout_count": 543
+    },
+    {
+      "name": "FiiOMusic",
+      "package": "com.fiio.music",
+      "activity_count": 32,
+      "layout_count": 157
+    },
+    {
+      "name": "FiiOFileManager",
+      "package": "com.example.resoucemanager",
+      "activity_count": 6,
+      "layout_count": 60
+    },
+    {
+      "name": "GalleryNew",
+      "package": "com.fiio.image.imageloader",
+      "activity_count": 4,
+      "layout_count": 54
+    },
+    {
+      "name": "AboutFiio",
+      "package": "com.android.aboutfiio",
+      "activity_count": 7,
+      "layout_count": 15
+    },
+    {
+      "name": "FiiOUpdate",
+      "package": "com.android.fiioupdate",
+      "activity_count": 8,
+      "layout_count": 12
+    },
+    {
+      "name": "AirPlay",
+      "package": "com.wh",
+      "activity_count": 1,
+      "layout_count": 1
+    },
+    {
+      "name": "UsbAudioClass",
+      "package": "com.android.usbaudioclass",
+      "activity_count": 2,
+      "layout_count": 3
+    },
+    {
+      "name": "PackageInstaller",
+      "package": "com.android.packageinstaller",
+      "activity_count": 9,
+      "layout_count": 142
+    },
+    {
+      "name": "AodService",
+      "package": "com.example.aodservice",
+      "activity_count": 0,
+      "layout_count": 1
+    }
+  ]
+}

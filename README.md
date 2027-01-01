@@ -39,6 +39,11 @@ The native APK is compiled, development-signed and verified offline. A private s
 
 Earlier experimental work and source manifest remain in the [M6 development fork](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9).
 
+## v0.8 UI design review (no firmware change)
+
+- [UI roadmap](docs/ui/UI-ROADMAP.md)
+- [Interactive UI workbench](https://manimaran420.github.io/DOT-OS-M6/ui/ui-workbench.html) — 266 stock-derived and historical DOT entries, editable design decisions and an independent 480×800 simulator. Export decisions before closing.
+
 ## Special thanks
 
 **Our sincere gratitude to FiiO, Samsung, the Android and Linux communities, and every upstream contributor. Their engineering and dedication made DOT OS M6 possible.**

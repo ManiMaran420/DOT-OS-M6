@@ -33,7 +33,7 @@ with sync_playwright() as p:
     page.get_by_role('button',name='Support & update').click()
     page.get_by_role('button',name='Firmware update').click()
     page.get_by_role('button',name='Local update').click()
-    page.get_by_role('button',name='Cancel',exact=True).click()
+    page.get_by_role('button',name='Cancel').click()
     assert page.locator('#screen h2').inner_text()=='Firmware update'
     page.get_by_role('button',name='APPS',exact=True).click()
     page.get_by_role('button',name='Store').click()

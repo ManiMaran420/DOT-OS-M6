@@ -19,3 +19,16 @@ Record firmware hash, device model/build, timestamp, observed results and logs f
 | Release | Record exact tested commit, APK and OTA digest, evidence, approval and signing provenance. No promotion on failed or blocked critical tests. |
 
 Baseline and candidate reports use `development/v0.7/tools/device-check.py`. Use a separate output filename each time and review the private content before sharing.
+
+## Capture and compare phases
+
+Run on a PC with ADB installed and a single authorized M6. Specify the exact serial if multiple devices are present.
+
+```sh
+python3 development/v0.7/tools/device-check.py --phase stock --out stock.json
+python3 development/v0.7/tools/device-check.py --phase apk --out apk.json
+python3 development/v0.7/tools/device-check.py --phase candidate --out candidate.json
+python3 development/v0.7/tools/device-check.py --phase rollback --out rollback.json
+```
+
+Only collect the phase corresponding to the actual installed software. No device writes are performed. The tool resolves the actual system partition by-name link and reports the sysfs sector count as bytes if accessible. Inspect each command exit status; missing permission, missing sysfs attributes and timeouts mean unknown rather than pass. Manually record backup/restore, analog measurements, key events, USB routes and actual update acceptance. Reports may contain personal information and must remain private until reviewed.

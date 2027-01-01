@@ -2,6 +2,8 @@
 """Prove all paths, content, permissions, owner and group preserved except DOT Home content."""
 from dissect.extfs import ExtFS
 import hashlib,stat,sys,json,subprocess,tempfile,pathlib
+sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"tools"))
+from ota_common import require,sha
 def inv(path):
  d={}
  with open(path,'rb') as f:
@@ -24,10 +26,10 @@ def xattrs(img,paths):
   if any('not found' in s.lower() or 'error' in s.lower() for s in r.stderr.splitlines()):raise ValueError(r.stderr)
   return r.stdout
 a,b=map(inv,sys.argv[1:])
-assert set(a)==set(b),"Path changes"
+require(set(a)==set(b),"Path changes")
 changed=sorted(k for k in a if a[k]!=b[k])
 apk='/app/DOTHome/DOTHome.apk'
-assert changed==[apk],changed
-assert dict(a[apk],content=b[apk]['content'])==b[apk],"Metadata changed"
-assert xattrs(sys.argv[1],a)==xattrs(sys.argv[2],b),"Extended attributes changed"
-print(json.dumps(dict(entries=len(a),changed=changed,mode_owner_group="same",debugfs_ea_list="same"),indent=2))
+require(changed==[apk],str(changed))
+require(dict(a[apk],content=b[apk]['content'])==b[apk],"Metadata changed")
+require(xattrs(sys.argv[1],a)==xattrs(sys.argv[2],b),"Extended attributes changed")
+print(json.dumps(dict(entries=len(a),changed=changed,mode_owner_group="same",debugfs_ea_list="same",base_image_sha256=sha(sys.argv[1]),image_sha256=sha(sys.argv[2]),apk_sha256=b[apk]["content"]),indent=2))

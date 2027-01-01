@@ -47,3 +47,14 @@ jobs:
       - run: python -m pip install playwright==1.51.0
       - run: python -m playwright install --with-deps chromium
       - run: python development/v0.7/tests/test-preview.py
+  release-guards:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install dissect.extfs==3.15
+      - run: command -v mke2fs && command -v debugfs
+      - run: python development/v0.7/tests/test-device-check.py
+      - run: python development/v0.7/tests/test-image-gate.py

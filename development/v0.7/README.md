@@ -26,3 +26,15 @@ python3 tests/check-ota.py v06.zip DOT-OS-M6-v0.7-TESTKEY-UNTESTED.zip candidate
 ```
 
 Do not proceed if any step fails. Signing and build timestamps can change digests. The included report records the specific completed private build and cannot be substituted for a new build's evidence. No boot or recovery payload is generated, no proprietary system image is published. [Installation and limitations](../../INSTALL.md).
+
+## One-command local release gate
+
+The public source repo contains the verified DOT APK and evidence; keep stock-derived OTAs, images and keys outside GitHub. Requires Python 3.12+, OpenSSL, e2fsprogs, Android build-tools 34 and `dissect.extfs==3.15`. Use a private path without spaces and at least 5 GiB free disk.
+
+```sh
+export BUILD_TOOLS=/path/to/android-sdk/build-tools/34.0.0
+python3 tools/release-test.py --base /private/v06.zip --verify /private/DOT-OS-M6-v0.7-TESTKEY-UNTESTED.zip --out /private/canonical-evidence
+python3 tools/release-test.py --base /private/v06.zip --test-key /private/testkey.pk8 --out /private/rebuild
+```
+
+Verify mode checks the exact canonical digest. Rebuild mode uses the existing published development-signed APK and reconstructs and signs a new system-only ZIP. The private output is created after all checks pass. Filesystem timestamps and ZIP metadata may differ between builds; the full image and package hashes need not be identical. The direct packer independently compares the base against the actual candidate, checks the embedded APK matches the published build, and requires a clean ext4 image before signing. Test-key output never receives production trust. Never upload the private output directory to a public Actions artifact or release.

@@ -35,3 +35,11 @@ Baseline GitHub main: `a2e4c417c31630f68e48cacd707bb8a5e7bee5cf`. The test branc
 ## Sources
 
 [Stock FiiO kernel source](https://github.com/FiiOapp/FiiO_Kernel_Android_M6-M7-M9) · [M6 development fork](https://github.com/ManiMaran420/FiiO_Kernel_Android_M6-M7-M9) · [FiiO manual](https://user-guide.fiio.net/M6%20Comlete%20User%20Manual-V1.1-EN.pdf). Prior private Phase03/04 audit contains stock recovery fstab, DTB and original/derived file hashes. See NOTICE for third-party obligations.
+
+## Release automation follow-up
+
+Main at `4dabffcf6e082ee8003e215716fbec7248a8d5f6` was independently downloaded, and all 74 tracked paths matched the local source and artifacts. GitHub Actions run 53169294081 passed both Android compilation and browser tests. The live HTTPS Pages HTML returned HTTP 200 and matched the committed docs/index.html byte-for-byte.
+
+The follow-up adds a mandatory pre-sign filesystem comparison and clean ext4 check in the direct packer, with the published APK digest enforced. A private release gate verifies the real canonical OTA or rebuilds a new test candidate and validates its actual recovery footer. Mock ADB and synthetic ext4 regressions cover wrong hardware, insufficient system capacity, unwanted file changes, modes and extended attributes. The physical unit is still unavailable; no boot, audio, network or recovery acceptance has been measured.
+
+Both the reconstructed candidate and the previously delivered canonical OTA independently passed the new gate on the local host. The rebuilt candidate has the same APK hash and only one changed named filesystem path compared to v0.6. Metadata comparison and CRC checks passed for both. The canonical package remains the recommended private artifact to avoid duplicate downloads. The new build's image/ZIP hashes differ because filesystem and ZIP metadata are not normalized. See [canonical evidence](../development/v0.7/build/canonical-release-evidence.json) and [fresh rebuild evidence](../development/v0.7/build/rebuild-evidence.json). Neither ZIP is published to GitHub.

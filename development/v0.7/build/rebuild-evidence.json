@@ -1,0 +1,34 @@
+{
+  "ota": {
+    "sha256": "fb2b00f741634760553c3458d35253ec16fbcb21d0bb660a97449a554570b56d",
+    "size": 502904855,
+    "members": [
+      "META-INF/com/android/metadata",
+      "META-INF/com/android/otacert",
+      "META-INF/com/google/android/update-binary",
+      "META-INF/com/google/android/updater-script",
+      "system.new.dat",
+      "system.patch.dat",
+      "system.transfer.list"
+    ],
+    "crc": "pass",
+    "signature": "pass against base embedded public test certificate",
+    "system_image": "36e9b0a2905ec11f46fb5b59900b67599602db527003fb09f22ca77f4a8d827c",
+    "hardware": "not tested"
+  },
+  "comparison": {
+    "entries": 1774,
+    "changed": [
+      "/app/DOTHome/DOTHome.apk"
+    ],
+    "mode_owner_group": "same",
+    "debugfs_ea_list": "same",
+    "base_image_sha256": "54d676b97f78ec9355b5d5005ad3a2e52333e8557929bd128e3feae82b47b11b",
+    "image_sha256": "36e9b0a2905ec11f46fb5b59900b67599602db527003fb09f22ca77f4a8d827c",
+    "apk_sha256": "c2a666dfe4308768b7e9004bf5e53077859488d9c2d40361f57d03906f564969"
+  },
+  "apk_sha256": "c2a666dfe4308768b7e9004bf5e53077859488d9c2d40361f57d03906f564969",
+  "base_ota_sha256": "e18d4e5ce5c5d9a33db282b1de9e809cdd8bb71f9eb8fef834d7f95742ab3889",
+  "hardware": "not tested",
+  "mode": "rebuild"
+}

@@ -31,7 +31,7 @@ These are goals, not verified firmware capabilities. No flashable firmware is in
 - [Installation and recovery guide](INSTALL.md)
 - [Complete system audit](docs/AUDIT.md)
 - [Physical test matrix](docs/HARDWARE-TEST.md)
-- [Interactive virtual M6](docs/index.html) — download and open locally in a browser. 
+- [Interactive virtual M6](https://manimaran420.github.io/DOT-OS-M6/) ([source](docs/index.html)) — download and open locally in a browser. 
 - [v0.7 native source and build instructions](development/v0.7/README.md)
 - [DOT App Store](appstore/README.md)
 

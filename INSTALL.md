@@ -43,3 +43,5 @@ Before trying it:
 5. On a dedicated test device, record flash/boot result, ten boots, all audio routes, Wi-Fi, Bluetooth, USB, microSD, suspend/wake and rollback. Validate official restore before promotion.
 
 For the original instructions see the [FiiO M6 user manual](https://user-guide.fiio.net/M6%20Comlete%20User%20Manual-V1.1-EN.pdf).
+
+See the detailed [recovery and rollback plan](docs/RECOVERY.md) before any full-system TEST installation. The public [interactive preview](https://manimaran420.github.io/DOT-OS-M6/) is a simulation only.

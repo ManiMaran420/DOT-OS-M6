@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Create a public-test-key OTA candidate locally. No production trust or device writes."""
-import argparse, tempfile, shutil, json
+import argparse, tempfile, shutil, json, sys
 from ota_common import *
 def main():
  p=argparse.ArgumentParser();p.add_argument('base',type=pathlib.Path);p.add_argument('image',type=pathlib.Path);p.add_argument('report',type=pathlib.Path);p.add_argument('key',type=pathlib.Path);p.add_argument('output',type=pathlib.Path);a=p.parse_args()
@@ -10,6 +10,14 @@ def main():
  require(not a.output.exists(),"Output exists")
  with tempfile.TemporaryDirectory(dir=a.output.resolve().parent) as tmp:
   t=pathlib.Path(tmp);out=t/'ota.zip';cert=t/'cert.pem';pem=t/'key.pem';sig=t/'sig';content=t/'content'
+  # Reconstruct the trusted base and independently compare every path before signing.
+  original=t/'base.img'
+  with zipfile.ZipFile(a.base) as old,old.open('system.new.dat') as source,original.open('xb') as dest:shutil.copyfileobj(source,dest)
+  require(sha(original)==BASE_IMAGE,"Wrong base image")
+  comparison=json.loads(run(sys.executable,str(pathlib.Path(__file__).resolve().parents[1]/'tests/compare-images.py'),str(original),str(a.image)))
+  require(comparison['image_sha256']==report['image_sha256'] and comparison['apk_sha256']==report['apk_sha256'],"Comparison/report mismatch")
+  require(comparison['apk_sha256']==sha(pathlib.Path(__file__).resolve().parents[1]/'build/DOT-Home-v0.7.apk'),"Candidate APK differs from published build")
+  subprocess.run(['e2fsck','-fn',str(a.image)],check=True,capture_output=True)
   with zipfile.ZipFile(a.base) as old,zipfile.ZipFile(out,'x',compression=zipfile.ZIP_DEFLATED,compresslevel=3,allowZip64=False) as z:
    for i in old.infolist():
     if i.filename=='system.new.dat':z.write(a.image,i.filename)
